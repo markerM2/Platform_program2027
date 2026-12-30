@@ -1,0 +1,17 @@
+{
+  "name": "Ближе к Богу — кабинет наставника",
+  "short_name": "Кабинет наставника",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#082c59",
+  "description": "Расписание лагеря, пять уроков и материалы наставника.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

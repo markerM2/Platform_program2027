@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#082c59">
+  <meta name="description" content="Личный кабинет наставника зимнего лагеря: расписание, пять уроков и презентации.">
+  <title>Ближе к Богу — кабинет наставника</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="На главную">
+      <span class="brand-symbol">✝</span>
+      <span><b>БЛИЖЕ К БОГУ</b><small>кабинет наставника</small></span>
+    </a>
+    <nav class="top-links" aria-label="Основная навигация">
+      <a href="#schedule">Расписание</a>
+      <a href="#lessons">Уроки</a>
+    </nav>
+    <button id="install" class="install" hidden>Установить приложение</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark"></span> ЗИМНИЙ ЛАГЕРЬ · 3–7 ЯНВАРЯ 2027</div>
+        <h1>Ближе<br><em>к Богу.</em></h1>
+        <p class="hero-lead">Твой личный помощник на время лагеря: расписание, конспекты пяти уроков и материалы для служения — в одном месте.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#schedule">Открыть расписание <span>↘</span></a>
+          <a class="quiet-link" href="#lessons">Перейти к урокам</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="moon"></div><div class="cross">✝</div>
+        <div class="pine pine-one">♠</div><div class="pine pine-two">♠</div>
+        <div class="lantern"><i></i><b></b></div>
+        <div class="book"><span></span><span></span></div>
+        <div class="art-caption">ПУСТЬ ЭТОТ ЛАГЕРЬ<br>СТАНЕТ ВРЕМЕНЕМ<br><strong>БЛИЖЕ К БОГУ</strong></div>
+      </div>
+      <div class="hero-bottom"><span>ЛИЧНЫЕ МАТЕРИАЛЫ НАСТАВНИКА</span><span>01 — 05 · ПЯТЬ ТЕМ</span></div>
+    </section>
+
+    <section id="schedule" class="section-block">
+      <div class="section-heading">
+        <div><div class="eyebrow blue">ПЛАН ЛАГЕРЯ</div><h2>Расписание</h2><p>Все основные события и время на каждый день.</p></div>
+        <a class="outline-link" href="schedule-original.pdf" target="_blank" rel="noopener">Оригинал PDF ↗</a>
+      </div>
+      <div class="poster-card">
+        <img src="schedule-poster.png" alt="Красиво оформленное расписание зимнего лагеря с 3 по 7 января 2027 года">
+        <div class="poster-note"><span class="note-icon">✦</span><span><b>Общий план лагеря</b><small>Плакат можно открыть и увеличить отдельно.</small></span><a href="schedule-poster.png" target="_blank" rel="noopener">Открыть ↗</a></div>
+      </div>
+      <div class="schedule-panel">
+        <div class="schedule-panel-head"><div><span class="eyebrow blue">ПО ДНЯМ</span><h3>Точное расписание</h3></div><span class="panel-tag">2027</span></div>
+        <div class="schedule-tabs" id="scheduleTabs" role="tablist" aria-label="Дни расписания"></div>
+        <div class="schedule-date" id="scheduleDate"></div>
+        <div class="timeline" id="timeline" aria-live="polite"></div>
+        <p class="schedule-footnote">Примечание: в исходном PDF есть подробное расписание на 3, 4–5 и 6 января. Отдельный план на 7 января в документе не приведён. В расписании на 6 января время зарядки указано как 09:00 — оставлено без исправления по исходнику.</p>
+      </div>
+    </section>
+
+    <section id="lessons" class="section-block lessons-section">
+      <div class="section-heading">
+        <div><div class="eyebrow blue">ЦИКЛ «СТРОЙКА — ТОЛЬКО ХРИСТОС»</div><h2>Пять уроков</h2><p>Выбери тему, чтобы открыть полный конспект.</p></div>
+        <div class="lesson-count"><b>05</b><small>УРОКОВ</small></div>
+      </div>
+      <div class="lesson-layout">
+        <nav class="lesson-nav" id="dayNav" aria-label="Выбор урока"></nav>
+        <div class="lesson-main">
+          <div class="lesson-heading">
+            <div class="lesson-icon" id="lessonIcon">⌂</div>
+            <div><div class="eyebrow blue" id="lessonDay">УРОК 01</div><h3 id="lessonTitle">Фундамент</h3><p id="lessonSubtitle"></p></div>
+          </div>
+          <div class="content-tools"><span>КОНСПЕКТ НАСТАВНИКА</span><div><button id="textSize" type="button" aria-label="Изменить размер текста">АА</button><button id="topBtn" type="button" aria-label="Наверх">↑</button></div></div>
+          <article id="lessonContent" class="lesson-content" aria-live="polite"></article>
+          <div class="slide-card"><div class="slide-icon">▤</div><div><b>Презентация к уроку</b><small>Исходные слайды из материалов.</small></div><a id="slideLink" href="slides/Презентация-день-1.pptx">Открыть PPTX ↗</a></div>
+        </div>
+      </div>
+    </section>
+    <footer><span>БЛИЖЕ К БОГУ · 2027</span><span>Материалы для личного использования наставником</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
